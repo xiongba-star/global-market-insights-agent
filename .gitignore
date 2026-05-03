@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+data/market.db
+data/backups/
+dist/
+*.log
+.DS_Store
