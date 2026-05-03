@@ -7,6 +7,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 import analysisRoutes from './routes/analysis';
+import marketRoutes from './routes/market';
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -26,6 +27,7 @@ app.use(express.static(path.join(__dirname, '..', 'frontend')));
 
 // API
 app.use('/api/v1/analysis', analysisRoutes);
+app.use('/api/v1/market', marketRoutes);
 
 // Health
 app.get('/health', (_req, res) => {
